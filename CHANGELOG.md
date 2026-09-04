@@ -8,7 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [2026-09-04]
 
 ### Changed
-- Updated Astro from v5 to the latest v7 (7.3.1) and regenerated the lockfile
+- Updated Astro from v5 to the latest v7 (7.3.1) and regenerated the lockfile; verified `bun install --frozen-lockfile` and `bun run build` under the Dockerfile's pinned bun 1.3.8
 
 ## [2026-02-10]
 
