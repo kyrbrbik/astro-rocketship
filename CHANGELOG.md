@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [2026-02-10]
 
 ### Changed
+- Updated the Bun Docker image from `1.3.8-slim` to `1.4.1-slim` (latest)
 - Updated system status text from "Systems Online" to "Systems Up and Running" on the main page (PR #6)
 
 ## [2026-02-09]
